@@ -598,6 +598,7 @@ B2B brands report **6X-27X higher conversion rates** from AI search platforms vs
 - [Traffic Think Tank](https://trafficthinktank.com/) - Paid SEO Community.
 - [Superpath](https://superpath.co/) - Content marketing community with growing GEO focus.
 - [GEO Community on Discord](https://discord.gg/geo-optimization) - Active Discord server dedicated to GEO strategies.
+- [The GEO Community](https://thegeocommunity.com/) - Community for generative engine optimization practitioners, with guided learning paths, technical guides, and AI search experiments.
 
 
 ## Official Platform News
@@ -663,6 +664,7 @@ B2B brands report **6X-27X higher conversion rates** from AI search platforms vs
 - [Women in Tech SEO](https://womenintechseo.com/newsletter/) - SEO Industry Insights.
 - [The Neuron](https://www.theneurondaily.com/) - Daily AI newsletter covering search and marketing implications.
 - [AI Breakfast](https://aibreakfast.beehiiv.com/) - Weekly AI search and marketing roundup.
+- [AI Search Signals Newsletter](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7500000358623166464) - LinkedIn newsletter covering how AI search engines retrieve, rank, cite, and recommend sources.
 
 
 ## Books
