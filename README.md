@@ -128,6 +128,7 @@
 | **Botify** | Enterprise SEO platform with AI search readiness scoring and crawl optimization | [botify.com](https://www.botify.com) |
 | **Foglift** | AI-powered GEO readiness scanner analyzing llms.txt, structured data, crawlability, and AI search visibility. Free scan with API and MCP server | [foglift.io](https://foglift.io) |
 | **auto-geo** | Open-source CLI that audits pages for AI-citation readiness and measures whether ChatGPT, Claude, Gemini, Perplexity, and Grok cite a domain | [github.com/shadowresearch/auto-geo](https://github.com/shadowresearch/auto-geo) |
+| **Fenn.sh** | AI visibility tracker for local and service businesses: runs buyer prompts across ChatGPT, Claude, Gemini, Perplexity and Grok, shows competitors named instead and cited sources, and drafts page copy for each gap | [fenn.sh](https://fenn.sh) |
 
 
 ## AI Search Engines
