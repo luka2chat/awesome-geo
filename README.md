@@ -84,6 +84,7 @@
 | **WorkDuo.ai**     | Best for quick implementation for teams new to AI search optimization                                                                           | [workduo.ai](https://workduo.ai)                 |
 | **Quattr**         | Execution-focused SEO platform that connects traditional search performance with emerging AI visibility signals                                 | [quattr.com](https://quattr.com)                 |
 | **Surfeo**         | AI-powered GEO platform for SMBs; tracks brand visibility across ChatGPT, Gemini, Perplexity & Claude with content generation, audits, and scoring | [surfeo.ai](https://surfeo.ai)                   |
+| **Conqueror**      | SEO app with an AI agent; tracks brand mentions and share of voice in ChatGPT and Google AI Overviews, plus keyword research, rank tracking and site audits | [conquerorapp.com](https://conquerorapp.com) |
 
 ### Content Optimization Tools
 

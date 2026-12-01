@@ -84,6 +84,7 @@
 | **SEOTalos**       | 最适合 AI 模式和 AIO 追踪                                                         | [seotalos.com](https://seotalos.com)             |
 | **WorkDuo.ai**     | 最适合 AI 搜索优化新手团队快速实施                                                       | [workduo.ai](https://workduo.ai)                 |
 | **Quattr**         | 专注于执行的 SEO 平台，连接传统搜索性能与新兴 AI 可见性信号                                        | [quattr.com](https://quattr.com)                 |
+| **Conqueror**      | 带有 AI 代理的 SEO 应用；跟踪品牌在 ChatGPT 和 Google AI 概览中的提及与声量份额，并提供关键词研究、排名跟踪和网站审核 | [conquerorapp.com](https://conquerorapp.com) |
 
 ### 内容优化工具
 
