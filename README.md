@@ -38,6 +38,8 @@
 - [GEO-Bench: Benchmarking Ranking Manipulation in Generative Engine Optimization](https://arxiv.org/abs/2605.29107) - May 2026 benchmark comparing black-box, white-box, and white-hat GEO strategies under one protocol, scoring both effectiveness and stealth.
 - [Beyond the Vacuum: Combinatorial Strategy Selection for Competitor-Aware Generative Engine Optimization](https://arxiv.org/abs/2608.27631) - August 2026 paper showing that optimal rewriting strategies shift as competitors also optimize.
 - [Agent2UCB: Agentic System for Generative Engine Optimization](https://arxiv.org/abs/2608.29063) - August 2026 agentic GEO system that picks among nine strategies with a bandit policy while checking SEO quality and E-E-A-T-style credibility.
+- [Disentangling Answer Engine Optimization from Platform Growth: A Log-Based Natural Experiment on ChatGPT Referral Traffic](https://arxiv.org/abs/2606.04362) - June 2026 longitudinal field study on one domain that separates the effect of page changes from ChatGPT's own growth, using untouched pages on the same domain as a control.
+- [Do AI Assistants Fetch Empty Pages More? A Pre-Specified Log Study of ChatGPT-User Fetches, Referred Visits and Index Crawls on a Long-Tail Site](https://arxiv.org/abs/2611.41860) - November 2026 observational log study on one site of the pages ChatGPT's user-triggered agent fetched over four weeks, comparing re-fetches, assistant-referred visits, and prior Bingbot and Googlebot crawls.
 
 ### Articles & Guides
 
