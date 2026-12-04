@@ -521,6 +521,8 @@ Steps:
 4. Move the AI Traffic group above the Referral group
 5. Save and apply across acquisition reports
 
+- [AI referral tracking in GA4 and source checker](https://www.rovae.in/resources/ai-referral-tracking-setup) - Practical setup resource for checking source rules, separating internal QA and reporting attribution limits.
+
 ### Key Metrics
 
 | Metric                | Description                              | Measurement Method      |
