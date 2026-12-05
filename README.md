@@ -85,6 +85,8 @@
 | **Quattr**         | Execution-focused SEO platform that connects traditional search performance with emerging AI visibility signals                                 | [quattr.com](https://quattr.com)                 |
 | **Surfeo**         | AI-powered GEO platform for SMBs; tracks brand visibility across ChatGPT, Gemini, Perplexity & Claude with content generation, audits, and scoring | [surfeo.ai](https://surfeo.ai)                   |
 
+- [CitePulse](https://citepulse.pro) - Provides a free deterministic technical AEO readiness score and separate paid weekly prompt-based tracking of brand mentions and citations in AI answers.
+
 ### Content Optimization Tools
 
 | Tool                | Description                                                                                                                         | Link                                             |
