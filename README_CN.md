@@ -127,6 +127,7 @@
 | **seoClarity**                | 带有 GEO 分析模块的 AI 驱动企业内容优化平台                            | [seoclarity.net](https://www.seoclarity.net)           |
 | **Botify**                    | 具有 AI 搜索就绪度评分和爬虫优化的企业 SEO 平台                          | [botify.com](https://www.botify.com)                   |
 | **auto-geo**                  | 开源命令行工具，审计页面的 AI 引用就绪度，并测量 ChatGPT、Claude、Gemini、Perplexity 和 Grok 是否引用某个域名 | [github.com/shadowresearch/auto-geo](https://github.com/shadowresearch/auto-geo) |
+| **Sprites AI Visibility MCP** | AEO 与 GEO 的 MCP 服务器（MIT 许可），追踪 ChatGPT、Perplexity、Gemini 和 AI Overviews 中的引用，并发布答案页面，由 Sprites 托管 | [github.com/sprites-ai/ai-visibility-mcp-server](https://github.com/sprites-ai/ai-visibility-mcp-server) |
 
 
 ## AI 搜索引擎
