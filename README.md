@@ -51,6 +51,7 @@
 - [Optimizing Content for ChatGPT and AI Assistants](https://ahrefs.com/blog/ai-seo/) - Ahrefs' AI content optimization strategies.
 - [How to Optimize for Google AI Overviews 2026](https://becomingseo.com/insights/aeo-geo/optimize-for-google-ai-overviews/) - Comprehensive guide to optimizing for Google AI Overviews.
 - [Why AI Assistants Pass Over HVAC Contractors](https://pickedbyagents.com/reports/why-ai-passes-hvac-contractors) - Data study of the reasons AI assistants gave for passing over local HVAC companies, with an [open dataset](https://github.com/gregm711/ai-assistant-hvac-picks) of picks and reasons in 2,383 cities.
+- [2026 AI Citation & No-JS GEO Benchmark (50 Commercial Pages)](https://citepeel.com/research/ai-citation-benchmark-2026/?utm_source=github&utm_medium=luka_awesome_geo&utm_campaign=citepeel_v3) - Empirical 4MB no-JS HTTP probe across 50 SaaS, AI, and EdTech pricing pages (SSR word counts, visible `$` pricing, `/llms.txt` adoption, and 200 AI-404 routes), with an [open dataset](https://github.com/15564412316-blip/awesome-ai-cited-pages).
 
 ### Video Tutorials
 - [Forget SEO Hacks — GEO Is About Credibility, Clarity, and Control](https://www.youtube.com/watch?v=-PFBgavuFrs) - In-depth GEO strategy focusing on building AI visibility through authority.
@@ -128,6 +129,7 @@
 | **Botify** | Enterprise SEO platform with AI search readiness scoring and crawl optimization | [botify.com](https://www.botify.com) |
 | **Foglift** | AI-powered GEO readiness scanner analyzing llms.txt, structured data, crawlability, and AI search visibility. Free scan with API and MCP server | [foglift.io](https://foglift.io) |
 | **auto-geo** | Open-source CLI that audits pages for AI-citation readiness and measures whether ChatGPT, Claude, Gemini, Perplexity, and Grok cite a domain | [github.com/shadowresearch/auto-geo](https://github.com/shadowresearch/auto-geo) |
+| **CitePeel** | No-JS SSR & pricing auditor, `/llms.txt` validator, off-site consensus scanner, and remote MCP server (`https://citepeel.com/mcp`) | [citepeel.com](https://citepeel.com/?utm_source=github&utm_medium=luka_awesome_geo&utm_campaign=citepeel_v3) |
 
 
 ## AI Search Engines
