@@ -84,6 +84,7 @@
 | **SEOTalos**       | 最适合 AI 模式和 AIO 追踪                                                         | [seotalos.com](https://seotalos.com)             |
 | **WorkDuo.ai**     | 最适合 AI 搜索优化新手团队快速实施                                                       | [workduo.ai](https://workduo.ai)                 |
 | **Quattr**         | 专注于执行的 SEO 平台，连接传统搜索性能与新兴 AI 可见性信号                                        | [quattr.com](https://quattr.com)                 |
+| **WorkAgent GEO**  | 实时 `/llms.txt`、Schema.org JSON-LD 与 6 大 AI 爬虫放行体检平台，附 200 站公开基准数据集、REST API 及开源 MIT CLI（[workagent-geo-cli](https://github.com/sylvia-ccc/workagent-geo-cli)）。 | [geo.workagentpro.com](https://geo.workagentpro.com) |
 
 ### 内容优化工具
 
