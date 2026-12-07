@@ -576,6 +576,8 @@ graph LR
 
 B2B brands report **6X-27X higher conversion rates** from AI search platforms vs. traditional search. Backlinko's 2025 analysis shows an **800% YoY increase** in website traffic from LLMs (Q2 2024 → Q2 2025).
 
+- [AI & SaaS llms.txt & GEO Benchmark (30 Domains)](https://github.com/Sagetong/ai-saas-llms-txt-benchmark) - Reproducible MIT-licensed dataset (CSV/JSON) measuring root /llms.txt adoption, 15 AI crawler robots.txt rules, and public ATS hiring signals across 30 leading AI and SaaS domains.
+
 ### Industry Analysis
 
 | Industry                 | GEO Considerations                                                 |
