@@ -84,6 +84,7 @@
 | **WorkDuo.ai**     | Best for quick implementation for teams new to AI search optimization                                                                           | [workduo.ai](https://workduo.ai)                 |
 | **Quattr**         | Execution-focused SEO platform that connects traditional search performance with emerging AI visibility signals                                 | [quattr.com](https://quattr.com)                 |
 | **Surfeo**         | AI-powered GEO platform for SMBs; tracks brand visibility across ChatGPT, Gemini, Perplexity & Claude with content generation, audits, and scoring | [surfeo.ai](https://surfeo.ai)                   |
+| **WorkAgent GEO**  | Live `/llms.txt`, Schema.org JSON-LD, and 6-bot AI crawler auditor with a 200-site benchmark index, REST API, and MIT CLI ([workagent-geo-cli](https://github.com/sylvia-ccc/workagent-geo-cli)). | [geo.workagentpro.com](https://geo.workagentpro.com) |
 
 ### Content Optimization Tools
 
