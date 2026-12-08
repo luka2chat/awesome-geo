@@ -78,6 +78,7 @@
 | **Otterly.AI**     | AI search engine ranking tracker                                                                                                                | [otterly.ai](https://otterly.ai)                 |
 | **Peec AI**        | Analyze brand mentions in AI search                                                                                                             | [peec.ai](https://peec.ai)                       |
 | **Ezeo**           | AI-powered SEO, GEO & AEO platform tracking ChatGPT, Claude, Perplexity, Gemini, Grok, and Reddit                                               | [ezeo.ai](https://ezeo.ai)                       |
+| **Google AI Mode to PDF** | Chrome extension to export Google AI Mode chats and AI Overviews to PDF or Markdown for GEO research and archiving | [neocortexai.in](https://neocortexai.in/google-ai-mode-to-pdf) |
 | **Prompt Monitor** | Track and optimize AI search performance with prompt-level analytics                                                                            | [promptmonitor.io](https://www.promptmonitor.io) |
 | **Knowatoa**       | AI search visibility analytics platform                                                                                                         | [knowatoa.com](https://knowatoa.com)             |
 | **SEOTalos**       | Best for AI Mode & AIO Tracking                                                                                                                 | [seotalos.com](https://seotalos.com)             |
