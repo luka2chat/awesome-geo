@@ -84,6 +84,7 @@
 | **WorkDuo.ai**     | Best for quick implementation for teams new to AI search optimization                                                                           | [workduo.ai](https://workduo.ai)                 |
 | **Quattr**         | Execution-focused SEO platform that connects traditional search performance with emerging AI visibility signals                                 | [quattr.com](https://quattr.com)                 |
 | **Surfeo**         | AI-powered GEO platform for SMBs; tracks brand visibility across ChatGPT, Gemini, Perplexity & Claude with content generation, audits, and scoring | [surfeo.ai](https://surfeo.ai)                   |
+| **AnswerGravity**  | GEO for small businesses that does the work as well as the tracking: weekly articles published to a connected CMS, daily checks on ChatGPT, Gemini, Google AI Overviews, AI Mode and Perplexity | [answergravity.com](https://answergravity.com/en) |
 
 ### Content Optimization Tools
 
