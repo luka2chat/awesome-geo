@@ -90,6 +90,7 @@
 | Tool                | Description                                                                                                                         | Link                                             |
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ |
 | **Clearscope**      | AI-powered content optimization platform                                                                                            | [clearscope.io](https://clearscope.io)           |
+| **SignalOS** | Open-source (MIT) playbook and zero-dependency CLI that checks a public page for AI crawler access, llms.txt, sitemap, JSON-LD and sameAs. | [github.com/topgeoclaim/signalos-playbook](https://github.com/topgeoclaim/signalos-playbook) |
 | **Surfer SEO**      | Content optimization and SERP analysis                                                                                              | [surferseo.com](https://surferseo.com)           |
 | **MarketMuse**      | AI content strategy platform                                                                                                        | [marketmuse.com](https://marketmuse.com)         |
 | **Frase**           | Agentic SEO & GEO platform with AI research, content creation, and real-time GEO scoring across ChatGPT, Perplexity, Claude, Gemini | [frase.io](https://frase.io)                     |
