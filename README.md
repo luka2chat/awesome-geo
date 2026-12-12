@@ -128,6 +128,7 @@
 | **Botify** | Enterprise SEO platform with AI search readiness scoring and crawl optimization | [botify.com](https://www.botify.com) |
 | **Foglift** | AI-powered GEO readiness scanner analyzing llms.txt, structured data, crawlability, and AI search visibility. Free scan with API and MCP server | [foglift.io](https://foglift.io) |
 | **auto-geo** | Open-source CLI that audits pages for AI-citation readiness and measures whether ChatGPT, Claude, Gemini, Perplexity, and Grok cite a domain | [github.com/shadowresearch/auto-geo](https://github.com/shadowresearch/auto-geo) |
+| **Wren GEO** | ChatGPT-only GEO workflow that discovers narrow buyer questions, scores cited sources, and drafts ready-to-publish pages ($29-$49/mo), plus a free AI crawler checker | [wrengeo.com](https://wrengeo.com) |
 
 
 ## AI Search Engines
@@ -656,6 +657,7 @@ B2B brands report **6X-27X higher conversion rates** from AI search platforms vs
 - [AI Overviews Tracker](https://aioverviews.com/) - Real-time tracking of Google AI Overviews expansion and impact.
 - [The Generative Search Digest](https://gensearchdigest.com/) - Weekly roundup of AI search developments and GEO strategies.
 - [LLMs.txt Directory](https://llmstxt.org/directory) - Directory of websites implementing the llms.txt standard.
+- [ChatGPT B2B SaaS Visibility Audits (Dec 2026 Open Datasets)](https://github.com/ahmetrnn/chatgpt-b2b-saas-audits-2026) - Open CSV/JSON datasets auditing 108 B2B SaaS companies across 5 categories (60 live ChatGPT queries, 336 cited URLs) plus a 39-run OpenAI API benchmark and pre-registered controlled GEO experiment.
 
 ### Newsletters
 
