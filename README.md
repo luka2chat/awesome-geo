@@ -51,6 +51,7 @@
 - [Optimizing Content for ChatGPT and AI Assistants](https://ahrefs.com/blog/ai-seo/) - Ahrefs' AI content optimization strategies.
 - [How to Optimize for Google AI Overviews 2026](https://becomingseo.com/insights/aeo-geo/optimize-for-google-ai-overviews/) - Comprehensive guide to optimizing for Google AI Overviews.
 - [Why AI Assistants Pass Over HVAC Contractors](https://pickedbyagents.com/reports/why-ai-passes-hvac-contractors) - Data study of the reasons AI assistants gave for passing over local HVAC companies, with an [open dataset](https://github.com/gregm711/ai-assistant-hvac-picks) of picks and reasons in 2,383 cities.
+- [Chinese Brands in ChatGPT Recommendations: October 2026 Benchmark](https://maxgrowth.ai/en/research/chinese-brands-ai-visibility-2026-10.html) - Empirical study of 24 overseas buyer questions across 12 product categories in ChatGPT, documenting brand recommendation share (21/24 first picks; 63% of 81 mentions) and cited source domains (`techradar.com` in 22/24, `tomsguide.com` in 16/24, plus Reddit, Wikipedia, and official brand stores).
 
 ### Video Tutorials
 - [Forget SEO Hacks — GEO Is About Credibility, Clarity, and Control](https://www.youtube.com/watch?v=-PFBgavuFrs) - In-depth GEO strategy focusing on building AI visibility through authority.
