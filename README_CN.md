@@ -127,6 +127,7 @@
 | **seoClarity**                | 带有 GEO 分析模块的 AI 驱动企业内容优化平台                            | [seoclarity.net](https://www.seoclarity.net)           |
 | **Botify**                    | 具有 AI 搜索就绪度评分和爬虫优化的企业 SEO 平台                          | [botify.com](https://www.botify.com)                   |
 | **auto-geo**                  | 开源命令行工具，审计页面的 AI 引用就绪度，并测量 ChatGPT、Claude、Gemini、Perplexity 和 Grok 是否引用某个域名 | [github.com/shadowresearch/auto-geo](https://github.com/shadowresearch/auto-geo) |
+| **chinese-ai-engine-sources** | 开源中文 AI 引擎引用信源月度数据集（CC BY 4.0），追踪 12 个 AI 引擎在 45 道中文 GEO 题下的被引域名分布，附 MIT 许可的精确文章 ID 匹配脚本。 | [github.com/ZhiMaHang/chinese-ai-engine-sources](https://github.com/ZhiMaHang/chinese-ai-engine-sources) |
 
 
 ## AI 搜索引擎
