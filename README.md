@@ -97,6 +97,7 @@
 | **Writesonic**      | AI content generation platform with AEO features.                                                                                   | [writesonic.com](https://writesonic.com)         |
 | **Answer Socrates** | Best for GEO Keyword Discovery                                                                                                      | [answersocrates.com](https://answersocrates.com) |
 | **geo-check**       | Open source CLI that scores a site's AI crawler access and readability from robots.txt, sitemap, llms.txt and sampled pages. No LLM in the scoring path | [github.com/vasco-branco06/geo-check](https://github.com/vasco-branco06/geo-check) |
+| **Rankmaxxing** | SEO and GEO skills: get your business listed, cited and found by search and AI engines. Open source (MIT) Agent Skills. | [github.com/justrank/seo-geo-rankmaxxing](https://github.com/justrank/seo-geo-rankmaxxing) |
 
 ### Brand Monitoring
 
