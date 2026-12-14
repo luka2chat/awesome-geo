@@ -84,6 +84,8 @@
 | **WorkDuo.ai**     | Best for quick implementation for teams new to AI search optimization                                                                           | [workduo.ai](https://workduo.ai)                 |
 | **Quattr**         | Execution-focused SEO platform that connects traditional search performance with emerging AI visibility signals                                 | [quattr.com](https://quattr.com)                 |
 | **Surfeo**         | AI-powered GEO platform for SMBs; tracks brand visibility across ChatGPT, Gemini, Perplexity & Claude with content generation, audits, and scoring | [surfeo.ai](https://surfeo.ai)                   |
+| **FactsForAI**     | Free check of what AI answer engines say about a local business (hours, address, phone, services), with ready-to-paste JSON-LD, robots.txt and llms.txt fixes; also a free remote MCP server | [factsforai.com](https://factsforai.com)         |
+
 
 ### Content Optimization Tools
 
