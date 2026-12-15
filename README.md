@@ -97,6 +97,7 @@
 | **Writesonic**      | AI content generation platform with AEO features.                                                                                   | [writesonic.com](https://writesonic.com)         |
 | **Answer Socrates** | Best for GEO Keyword Discovery                                                                                                      | [answersocrates.com](https://answersocrates.com) |
 | **geo-check**       | Open source CLI that scores a site's AI crawler access and readability from robots.txt, sitemap, llms.txt and sampled pages. No LLM in the scoring path | [github.com/vasco-branco06/geo-check](https://github.com/vasco-branco06/geo-check) |
+| **AXLint**          | Open source CLI (MIT, zero deps) with 25 checks across discoverability, readability, structured data and agent callability (MCP endpoint, discovery files, OAuth metadata, A2A card); JSON/Markdown/HTML reports | [github.com/benmooo/axlint](https://github.com/benmooo/axlint) |
 
 ### Brand Monitoring
 
