@@ -128,6 +128,7 @@
 | **Botify** | Enterprise SEO platform with AI search readiness scoring and crawl optimization | [botify.com](https://www.botify.com) |
 | **Foglift** | AI-powered GEO readiness scanner analyzing llms.txt, structured data, crawlability, and AI search visibility. Free scan with API and MCP server | [foglift.io](https://foglift.io) |
 | **auto-geo** | Open-source CLI that audits pages for AI-citation readiness and measures whether ChatGPT, Claude, Gemini, Perplexity, and Grok cite a domain | [github.com/shadowresearch/auto-geo](https://github.com/shadowresearch/auto-geo) |
+| **Ghost URLs** | Open-source CLI and agent skill that finds 404 URLs AI assistants invent for your site from server logs or analytics exports, and writes the redirects to fix them | [github.com/aliashes123/ghost-urls](https://github.com/aliashes123/ghost-urls) |
 
 
 ## AI Search Engines
