@@ -51,6 +51,7 @@
 - [Optimizing Content for ChatGPT and AI Assistants](https://ahrefs.com/blog/ai-seo/) - Ahrefs 的 AI 内容优化策略。
 - [How to Optimize for Google AI Overviews 2026](https://becomingseo.com/insights/aeo-geo/optimize-for-google-ai-overviews/) - 2026 年 Google AI 概述优化完整指南。
 - [Why AI Assistants Pass Over HVAC Contractors](https://pickedbyagents.com/reports/why-ai-passes-hvac-contractors) - 数据研究：AI 助手在推荐本地暖通（HVAC）服务商时淘汰候选商家的理由，附覆盖 2,383 个城市推荐结果与理由的[开放数据集](https://github.com/gregm711/ai-assistant-hvac-picks)。
+- [GEO学习网](https://geoxuexi.net/start/) - 面向中文用户的免费 7 天 GEO 入门课，针对豆包、DeepSeek、通义千问和腾讯元宝，并每周公开这四个 AI 的引用来源统计（[AI 引用榜](https://geoxuexi.net/data/)）。
 
 ### 视频教程
 
