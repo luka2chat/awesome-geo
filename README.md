@@ -115,6 +115,7 @@
 | **Google Rich Results Test** | Test structured data                                    | [Google Tool](https://search.google.com/test/rich-results)                  |
 | **Schema Markup Generator**  | Structured data generator                               | [technicalseo.com](https://technicalseo.com/tools/schema-markup-generator/) |
 | **Schema Pro**               | WordPress plugin for automated Schema markup generation | [wpschema.com](https://wpschema.com)                                        |
+| **AI BIO** | Free personal or business profile page written to be read by AI agents, also served as Markdown, JSON and its own llms.txt | [aibio.site](https://aibio.site) |
 
 ### AI Citation & Visibility Analytics
 
