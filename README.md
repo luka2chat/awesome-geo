@@ -80,6 +80,7 @@
 | **Ezeo**           | AI-powered SEO, GEO & AEO platform tracking ChatGPT, Claude, Perplexity, Gemini, Grok, and Reddit                                               | [ezeo.ai](https://ezeo.ai)                       |
 | **Prompt Monitor** | Track and optimize AI search performance with prompt-level analytics                                                                            | [promptmonitor.io](https://www.promptmonitor.io) |
 | **Knowatoa**       | AI search visibility analytics platform                                                                                                         | [knowatoa.com](https://knowatoa.com)             |
+| **RankHound**      | SEO automation software built on Google Search Console data with weekly rank tracking and monthly AI visibility tracking across ChatGPT, Claude, Gemini, Perplexity, and Google AI | [rankhound.ai](https://rankhound.ai)             |
 | **SEOTalos**       | Best for AI Mode & AIO Tracking                                                                                                                 | [seotalos.com](https://seotalos.com)             |
 | **WorkDuo.ai**     | Best for quick implementation for teams new to AI search optimization                                                                           | [workduo.ai](https://workduo.ai)                 |
 | **Quattr**         | Execution-focused SEO platform that connects traditional search performance with emerging AI visibility signals                                 | [quattr.com](https://quattr.com)                 |
