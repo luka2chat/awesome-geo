@@ -84,6 +84,7 @@
 | **WorkDuo.ai**     | Best for quick implementation for teams new to AI search optimization                                                                           | [workduo.ai](https://workduo.ai)                 |
 | **Quattr**         | Execution-focused SEO platform that connects traditional search performance with emerging AI visibility signals                                 | [quattr.com](https://quattr.com)                 |
 | **Surfeo**         | AI-powered GEO platform for SMBs; tracks brand visibility across ChatGPT, Gemini, Perplexity & Claude with content generation, audits, and scoring | [surfeo.ai](https://surfeo.ai)                   |
+| **open-profound** | Open-source (MIT), self-hosted GEO and agent-readiness monitor (Docker Compose, zero-dep Node 18+); tracks AI mentions via BYO OpenAI/OpenRouter/Perplexity/Ollama keys and runs deterministic HTTP checks | [github.com/emirflux/open-profound](https://github.com/emirflux/open-profound) |
 
 ### Content Optimization Tools
 
