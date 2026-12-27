@@ -84,6 +84,7 @@
 | **WorkDuo.ai**     | Best for quick implementation for teams new to AI search optimization                                                                           | [workduo.ai](https://workduo.ai)                 |
 | **Quattr**         | Execution-focused SEO platform that connects traditional search performance with emerging AI visibility signals                                 | [quattr.com](https://quattr.com)                 |
 | **Surfeo**         | AI-powered GEO platform for SMBs; tracks brand visibility across ChatGPT, Gemini, Perplexity & Claude with content generation, audits, and scoring | [surfeo.ai](https://surfeo.ai)                   |
+| **NameIO**         | Self-serve AI visibility (ChatGPT, Gemini, Google AI Overviews, Perplexity) and SEO workspace with Search Console, GA4 revenue/lead impact, 32 readiness checks, and hosted OAuth 2.1 MCP (`https://app.getnameio.com/mcp`, 78 tools) + 15 MIT skills | [getnameio.com](https://getnameio.com)           |
 
 ### Content Optimization Tools
 
