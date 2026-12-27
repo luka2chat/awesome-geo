@@ -84,6 +84,7 @@
 | **SEOTalos**       | 最适合 AI 模式和 AIO 追踪                                                         | [seotalos.com](https://seotalos.com)             |
 | **WorkDuo.ai**     | 最适合 AI 搜索优化新手团队快速实施                                                       | [workduo.ai](https://workduo.ai)                 |
 | **Quattr**         | 专注于执行的 SEO 平台，连接传统搜索性能与新兴 AI 可见性信号                                        | [quattr.com](https://quattr.com)                 |
+| **GEO Citation X-Ray** | 免费实时 AI 推荐位透视、4 大 AI 搜索爬虫 WAF 暗拦实测、Shopify/SaaS 双轨诊断与代码修复包生成器，支持官方 MCP Registry 远程接入 | [maoxunxing.com/ai/geo-health-check](https://maoxunxing.com/ai/geo-health-check/) |
 
 ### 内容优化工具
 
