@@ -128,6 +128,7 @@
 | **Botify** | Enterprise SEO platform with AI search readiness scoring and crawl optimization | [botify.com](https://www.botify.com) |
 | **Foglift** | AI-powered GEO readiness scanner analyzing llms.txt, structured data, crawlability, and AI search visibility. Free scan with API and MCP server | [foglift.io](https://foglift.io) |
 | **auto-geo** | Open-source CLI that audits pages for AI-citation readiness and measures whether ChatGPT, Claude, Gemini, Perplexity, and Grok cite a domain | [github.com/shadowresearch/auto-geo](https://github.com/shadowresearch/auto-geo) |
+| **Store Guard** | Arabic-first AI-readiness audit for Salla/Zid e-commerce stores: crawls a store, grades 0–100 across 10 categories (AI crawler access, product schema, llms.txt, Arabic quality) and outputs an Arabic RTL report with a SHA-256 attestation receipt; open source (MIT) | [github.com/Yousofalali/store-guard](https://github.com/Yousofalali/store-guard) |
 
 
 ## AI Search Engines
