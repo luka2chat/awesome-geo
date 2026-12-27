@@ -97,6 +97,7 @@
 | **Writesonic**      | AI content generation platform with AEO features.                                                                                   | [writesonic.com](https://writesonic.com)         |
 | **Answer Socrates** | Best for GEO Keyword Discovery                                                                                                      | [answersocrates.com](https://answersocrates.com) |
 | **geo-check**       | Open source CLI that scores a site's AI crawler access and readability from robots.txt, sitemap, llms.txt and sampled pages. No LLM in the scoring path | [github.com/vasco-branco06/geo-check](https://github.com/vasco-branco06/geo-check) |
+| **The Visibility Bureau robots.txt checker** | Free web checker that finds AI crawler groups in robots.txt that no longer follow the site's wildcard rules | [thevisibilitybureau.com](https://thevisibilitybureau.com/tools/robots-checker/) |
 
 ### Brand Monitoring
 
@@ -332,6 +333,7 @@ Notes from the official documentation:
 - `ChatGPT-User` and `Perplexity-User` fetch pages on a user's request, and both vendors say robots.txt may not apply to them. Enforce hard blocks at the firewall using their published IP lists.
 - `Google-Extended` does **not** control AI Overviews or AI Mode. To opt out of those, use the Search generative AI control in Search Console, or `nosnippet` / `max-snippet` / `noindex`.
 - Robots.txt changes take about 24 hours to apply for OpenAI and Perplexity.
+- A crawler with its own group ignores the `User-agent: *` group ([RFC 9309](https://www.rfc-editor.org/rfc/rfc9309.html#section-2.2.1)). If you keep private paths under `*`, repeat those `Disallow` lines in each AI crawler group.
 - Anthropic requires the rules on every subdomain and supports `Crawl-delay`.
 
 #### llms.txt Configuration
