@@ -84,6 +84,7 @@
 | **WorkDuo.ai**     | Best for quick implementation for teams new to AI search optimization                                                                           | [workduo.ai](https://workduo.ai)                 |
 | **Quattr**         | Execution-focused SEO platform that connects traditional search performance with emerging AI visibility signals                                 | [quattr.com](https://quattr.com)                 |
 | **Surfeo**         | AI-powered GEO platform for SMBs; tracks brand visibility across ChatGPT, Gemini, Perplexity & Claude with content generation, audits, and scoring | [surfeo.ai](https://surfeo.ai)                   |
+| **GEO Citation X-Ray** | Free live AI recommendation X-Ray, 4-bot WAF probe (OAI-SearchBot/ChatGPT-User/PerplexityBot/Claude-SearchBot), Shopify/SaaS readiness auditor & drop-in fix generator with hosted Remote MCP (`io.github.XingMXTeam/geo-citation-xray-mcp`) | [maoxunxing.com/ai/geo-health-check](https://maoxunxing.com/ai/geo-health-check/) |
 
 ### Content Optimization Tools
 
