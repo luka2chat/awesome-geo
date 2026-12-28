@@ -115,6 +115,7 @@
 | **Google Rich Results Test** | Test structured data                                    | [Google Tool](https://search.google.com/test/rich-results)                  |
 | **Schema Markup Generator**  | Structured data generator                               | [technicalseo.com](https://technicalseo.com/tools/schema-markup-generator/) |
 | **Schema Pro**               | WordPress plugin for automated Schema markup generation | [wpschema.com](https://wpschema.com)                                        |
+| **geo-seo-mcp** | Zero-API-key open-source Python MCP server for GEO/AEO audits, AI crawler `robots.txt` checks, `/llms.txt` grading, and JSON-LD/llms.txt/robots patch generation. | [GitHub](https://github.com/R7lab/geo-seo-mcp) |
 
 ### AI Citation & Visibility Analytics
 
