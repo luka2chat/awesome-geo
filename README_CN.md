@@ -97,6 +97,7 @@
 | **Writesonic**      | 具有 AEO 功能的 AI 内容生成平台                                                          | [writesonic.com](https://writesonic.com)         |
 | **Answer Socrates** | 最适合 GEO 关键词发现                                                                 | [answersocrates.com](https://answersocrates.com) |
 | **geo-check**       | 开源命令行工具，基于 robots.txt、sitemap、llms.txt 和抽样页面为网站的 AI 爬虫可访问性与可读性打分，评分过程不依赖 LLM | [github.com/vasco-branco06/geo-check](https://github.com/vasco-branco06/geo-check) |
+| **geo-tools** | 开源、零依赖的 Node.js 命令行工具，检查 AI 爬虫规则、llms.txt、网站地图、JSON-LD 和初始 HTML 可读性 | [github.com/geoxuexi/geo-tools](https://github.com/geoxuexi/geo-tools) |
 
 ### 品牌监测
 
