@@ -115,6 +115,7 @@
 | **Google Rich Results Test** | Test structured data                                    | [Google Tool](https://search.google.com/test/rich-results)                  |
 | **Schema Markup Generator**  | Structured data generator                               | [technicalseo.com](https://technicalseo.com/tools/schema-markup-generator/) |
 | **Schema Pro**               | WordPress plugin for automated Schema markup generation | [wpschema.com](https://wpschema.com)                                        |
+| **Honegrade**                | Free browser tools that check llms.txt, JSON-LD structured data, robots.txt rules for AI crawlers, and page meta tags. | [honegrade.smallscalestudios.workers.dev](https://honegrade.smallscalestudios.workers.dev) |
 
 ### AI Citation & Visibility Analytics
 
