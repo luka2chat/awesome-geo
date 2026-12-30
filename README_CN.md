@@ -127,6 +127,7 @@
 | **seoClarity**                | 带有 GEO 分析模块的 AI 驱动企业内容优化平台                            | [seoclarity.net](https://www.seoclarity.net)           |
 | **Botify**                    | 具有 AI 搜索就绪度评分和爬虫优化的企业 SEO 平台                          | [botify.com](https://www.botify.com)                   |
 | **auto-geo**                  | 开源命令行工具，审计页面的 AI 引用就绪度，并测量 ChatGPT、Claude、Gemini、Perplexity 和 Grok 是否引用某个域名 | [github.com/shadowresearch/auto-geo](https://github.com/shadowresearch/auto-geo) |
+| **Canonry** | MIT 许可的自托管、Agent 优先 AEO 平台，结合品牌提及、实际服务端 AI 爬虫和用户触发的抓取请求分析、AI 引荐流量、搜索和站点分析、自然搜索与付费广告数据，并支持 Agent 审计及执行获批的操作。 | [github.com/Canonry/canonry](https://github.com/Canonry/canonry) |
 
 
 ## AI 搜索引擎
