@@ -115,6 +115,7 @@
 | **Google Rich Results Test** | Test structured data                                    | [Google Tool](https://search.google.com/test/rich-results)                  |
 | **Schema Markup Generator**  | Structured data generator                               | [technicalseo.com](https://technicalseo.com/tools/schema-markup-generator/) |
 | **Schema Pro**               | WordPress plugin for automated Schema markup generation | [wpschema.com](https://wpschema.com)                                        |
+| **OES DIGITAL llms.txt & AI Bot Checker** | Free bilingual `llms.txt` generator and 13-bot AI crawler `robots.txt` validator | [oesalgo.com](https://oesalgo.com/ai-bot-access-checker-hk.html) |
 
 ### AI Citation & Visibility Analytics
 
