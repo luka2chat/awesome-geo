@@ -41,6 +41,7 @@
 
 ### Articles & Guides
 
+- [AI Product GTM, Developer Marketing & GEO Glossary (18 Defined Terms)](https://ahang.ai/en/brand/glossary) - Bilingual Schema.org DefinedTermSet reference covering Generative Engine Optimization, Markdown content negotiation, entity disambiguation, and creator vetting metrics.
 - [Mastering Generative Engine Optimization in 2026: Full Guide](https://searchengineland.com/mastering-generative-engine-optimization-in-2026-full-guide-469142) - Search Engine Land's comprehensive 2026 GEO guide covering strategy, measurement, and implementation.
 - [Generative Engine Optimization (GEO): How to Win in AI Search](https://backlinko.com/generative-engine-optimization-geo) - Backlinko's data-backed GEO guide with practical optimization strategies.
 - [Generative Engine Optimization (GEO): A Marketer's Guide in 2026](https://www.webfx.com/blog/ai/generative-engine-optimization/) - WebFX's marketer-focused GEO guide.
