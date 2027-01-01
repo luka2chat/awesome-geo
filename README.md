@@ -41,7 +41,6 @@
 
 ### Articles & Guides
 
-- [AI Product GTM, Developer Marketing & GEO Glossary (18 Defined Terms)](https://ahang.ai/en/brand/glossary) - Bilingual Schema.org DefinedTermSet reference covering Generative Engine Optimization, Markdown content negotiation, entity disambiguation, and creator vetting metrics.
 - [Mastering Generative Engine Optimization in 2026: Full Guide](https://searchengineland.com/mastering-generative-engine-optimization-in-2026-full-guide-469142) - Search Engine Land's comprehensive 2026 GEO guide covering strategy, measurement, and implementation.
 - [Generative Engine Optimization (GEO): How to Win in AI Search](https://backlinko.com/generative-engine-optimization-geo) - Backlinko's data-backed GEO guide with practical optimization strategies.
 - [Generative Engine Optimization (GEO): A Marketer's Guide in 2026](https://www.webfx.com/blog/ai/generative-engine-optimization/) - WebFX's marketer-focused GEO guide.
@@ -52,6 +51,7 @@
 - [Optimizing Content for ChatGPT and AI Assistants](https://ahrefs.com/blog/ai-seo/) - Ahrefs' AI content optimization strategies.
 - [How to Optimize for Google AI Overviews 2026](https://becomingseo.com/insights/aeo-geo/optimize-for-google-ai-overviews/) - Comprehensive guide to optimizing for Google AI Overviews.
 - [Why AI Assistants Pass Over HVAC Contractors](https://pickedbyagents.com/reports/why-ai-passes-hvac-contractors) - Data study of the reasons AI assistants gave for passing over local HVAC companies, with an [open dataset](https://github.com/gregm711/ai-assistant-hvac-picks) of picks and reasons in 2,383 cities.
+- [AI Product GTM, Developer Marketing & GEO Glossary (18 Defined Terms)](https://ahang.ai/en/brand/glossary) - Bilingual Schema.org DefinedTermSet reference covering Generative Engine Optimization, Markdown content negotiation, entity disambiguation, and creator vetting metrics.
 
 ### Video Tutorials
 - [Forget SEO Hacks — GEO Is About Credibility, Clarity, and Control](https://www.youtube.com/watch?v=-PFBgavuFrs) - In-depth GEO strategy focusing on building AI visibility through authority.
