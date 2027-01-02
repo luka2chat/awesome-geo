@@ -97,6 +97,8 @@
 | **Writesonic**      | AI content generation platform with AEO features.                                                                                   | [writesonic.com](https://writesonic.com)         |
 | **Answer Socrates** | Best for GEO Keyword Discovery                                                                                                      | [answersocrates.com](https://answersocrates.com) |
 | **geo-check**       | Open source CLI that scores a site's AI crawler access and readability from robots.txt, sitemap, llms.txt and sampled pages. No LLM in the scoring path | [github.com/vasco-branco06/geo-check](https://github.com/vasco-branco06/geo-check) |
+| **wren-geo-mcp**    | Open-source (MIT, zero-dep) MCP server for Cursor/Claude Code: read-only repo GEO audit, AI crawler check, page audit, competitor gaps, llms.txt & JSON-LD | [github.com/ahmetrnn/wren-geo-mcp](https://github.com/ahmetrnn/wren-geo-mcp) |
+| **wrengeo-benchmarks** | Open (MIT / CC-BY-4.0) 12-CSV ChatGPT visibility benchmark (108 B2B vendors, 39 API runs, 156 app chats) + Wilson & 10k bootstrap 95% CI verifier | [github.com/ahmetrnn/wrengeo-benchmarks](https://github.com/ahmetrnn/wrengeo-benchmarks) |
 
 ### Brand Monitoring
 
